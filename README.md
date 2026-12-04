@@ -10,6 +10,13 @@ QA Internship assessments for **10Pearls**.
 |------------|------|-------------|
 | Assessment 1 | [Assignment1_ReqAnalysis.docx](Assignment1_ReqAnalysis.docx) | Requirement Analysis |
 
-## How to View
+## View & Edit Options
 
-Download `Assignment1_ReqAnalysis.docx` and open it with Microsoft Word, Google Docs, or any compatible word processor.
+| Option | Link |
+|--------|------|
+| **View online** | [Open in browser (Google Docs Viewer)](https://docs.google.com/gview?url=https%3A%2F%2Fraw.githubusercontent.com%2Fqasimzahoor825%2FQA-Intern-10Pearls%2Fmain%2FAssignment1_ReqAnalysis.docx&embedded=true) |
+| **Download** | [Download DOCX](https://raw.githubusercontent.com/qasimzahoor825/QA-Intern-10Pearls/main/Assignment1_ReqAnalysis.docx) |
+| **Edit README** | [Edit on GitHub](https://github.com/qasimzahoor825/QA-Intern-10Pearls/edit/main/README.md) |
+
+> **Note:** `Assignment1_ReqAnalysis.docx` is a binary Word file and cannot be edited directly on GitHub. To edit it, download the file and open it in Microsoft Word, Google Docs, or any compatible word processor, then upload the updated version.
+
