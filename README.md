@@ -10,6 +10,7 @@ QA Internship assessments for **10Pearls**.
 |------------|-------------|-------------|
 | Assessment 1 | [Assignment1_ReqAnalysis.docx](Assignment1_ReqAnalysis.docx) | Requirement Analysis |
 | Assessment 2 | [Assignment-2/](Assignment-2/) | Test documentation, test cases, and test run report (Execution/Reporting: 16 Dec 2026) |
+| Assessment 3 | [Assignment-3/](Assignment-3/) | Bug report (Excel) |
 
 ## Assessment 2 Files
 
