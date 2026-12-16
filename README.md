@@ -36,10 +36,27 @@ QA Internship assessments for **10Pearls**.
 
 ## View & Edit Options
 
+### Assignment 1
 | Option | Link |
 |--------|------|
-| **View Assignment 1 online** | [Open in browser (Google Docs Viewer)](https://docs.google.com/gview?url=https%3A%2F%2Fraw.githubusercontent.com%2Fqasimzahoor825%2FQA-Intern-10Pearls%2Fmain%2FAssignment1_ReqAnalysis.docx&embedded=true) |
-| **Download Assignment 1** | [Download DOCX](https://raw.githubusercontent.com/qasimzahoor825/QA-Intern-10Pearls/main/Assignment1_ReqAnalysis.docx) |
+| **View online** | [Open in Office Viewer](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fqasimzahoor825%2FQA-Intern-10Pearls%2Fmain%2FAssignment1_ReqAnalysis.docx) |
+| **Download** | [Download DOCX](https://raw.githubusercontent.com/qasimzahoor825/QA-Intern-10Pearls/main/Assignment1_ReqAnalysis.docx) |
+
+### Assignment 2
+| File | View | Download |
+|------|------|----------|
+| Test Plan (DOCX) | [View online](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fqasimzahoor825%2FQA-Intern-10Pearls%2Fmain%2FAssignment-2%2FTest%20Plan%20-%20Online%20Book%20Store.docx) | [Download](https://raw.githubusercontent.com/qasimzahoor825/QA-Intern-10Pearls/main/Assignment-2/Test%20Plan%20-%20Online%20Book%20Store.docx) |
+| Test Cases (CSV) | [View on GitHub](https://github.com/qasimzahoor825/QA-Intern-10Pearls/blob/main/Assignment-2/test_cases.csv) | [Download](https://raw.githubusercontent.com/qasimzahoor825/QA-Intern-10Pearls/main/Assignment-2/test_cases.csv) |
+| Execution Summary (HTML) | [View on GitHub](https://github.com/qasimzahoor825/QA-Intern-10Pearls/blob/main/Assignment-2/Report_Summary.html) | [Download](https://raw.githubusercontent.com/qasimzahoor825/QA-Intern-10Pearls/main/Assignment-2/Report_Summary.html) |
+| Execution Report (PDF) | [View on GitHub](https://github.com/qasimzahoor825/QA-Intern-10Pearls/blob/main/Assignment-2/test_run_report.pdf) | [Download](https://raw.githubusercontent.com/qasimzahoor825/QA-Intern-10Pearls/main/Assignment-2/test_run_report.pdf) |
+
+### Assignment 3
+| File | View | Download |
+|------|------|----------|
+| Bug Report (XLSX) | [View online](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fqasimzahoor825%2FQA-Intern-10Pearls%2Fmain%2FAssignment-3%2FBug_Report.xlsx) | [Download](https://raw.githubusercontent.com/qasimzahoor825/QA-Intern-10Pearls/main/Assignment-3/Bug_Report.xlsx) |
+
+| Option | Link |
+|--------|------|
 | **Edit README** | [Edit on GitHub](https://github.com/qasimzahoor825/QA-Intern-10Pearls/edit/main/README.md) |
 
 > **Note:** `.docx`/`.xlsx` files are binary and cannot be edited directly on GitHub. Download and edit in Microsoft Office/Google Docs-compatible apps, then upload the updated version.
