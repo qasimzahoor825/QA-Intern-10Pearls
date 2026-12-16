@@ -2,7 +2,8 @@
 
 QA Internship assessments for **10Pearls**.
 
-**Author:** Qasim Zahoor
+**Author:** Qasim Zahoor  
+**Repository:** https://github.com/qasimzahoor825/QA-Intern-10Pearls
 
 ## Contents
 
