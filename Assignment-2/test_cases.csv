@@ -1,33 +1,58 @@
-﻿ID,Title,Suite,Type,Priority,Created,
-TC-1,TC01 – View all posters on homepage,Sprint 1 – Browsing & Details,functional,high,30-04-26,
-TC-2,TC02 – Posters load correctly after page refresh,Sprint 1 – Browsing & Details,functional,high,30-04-26,
-TC-3,TC03 – Posters display correct thumbnail images,Sprint 1 – Browsing & Details,functional,high,30-04-26,
-TC-4,TC04 – Poster titles display correctly,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-5,TC05 – Poster pricing is visible,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-6,TC06 – Homepage handles no available posters,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-7,TC07 – Homepage loading state appears,Sprint 1 – Browsing & Details,functional,low,30-04-26,
-TC-8,TC08 – Filter posters by Anime category,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-9,TC09 – Filter posters by Movies category,Sprint 1 – Browsing & Details,functional,high,30-04-26,
-TC-10,TC10 – Clear category filter,Sprint 1 – Browsing & Details,functional,high,30-04-26,
-TC-11,TC11 – Empty category filter handling,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-12,TC12 – Search valid poster keyword,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-13,TC13 – Search invalid keyword,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-14,TC14 – Empty search input,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-15,TC15 – Search special characters,Sprint 1 – Browsing & Details,functional,critical,30-04-26,
-TC-16,TC16 – Search is case insensitive,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-17,TC17 – Open poster detail page,Sprint 1 – Browsing & Details,functional,low,30-04-26,
-TC-18,TC18 – Product description accuracy,Sprint 1 – Browsing & Details,functional,high,30-04-26,
-TC-19,TC19 – Product price consistency,Sprint 1 – Browsing & Details,functional,medium,30-04-26,
-TC-20,TC20 – Broken product image handling,Sprint 1 – Browsing & Details,functional,low,30-04-26,
-TC-21,TC21 – Add single poster to cart,Sprint 2 – Cart & Checkout,functional,high,30-04-26,
-TC-22,TC22 – Add multiple posters to cart,Sprint 2 – Cart & Checkout,functional,high,30-04-26,
-TC-23,TC23 – Add same poster twice,Sprint 2 – Cart & Checkout,functional,medium,30-04-26,
-TC-24,TC24 – Add unavailable poster,Sprint 2 – Cart & Checkout,functional,critical,30-04-26,
-TC-25,TC25 – Increase cart quantity,Sprint 2 – Cart & Checkout,functional,medium,30-04-26,
-TC-26,TC26 – Decrease cart quantity,Sprint 2 – Cart & Checkout,functional,medium,30-04-26,
-TC-27,TC27 – Remove cart item,Sprint 2 – Cart & Checkout,functional,medium,30-04-26,
-TC-28,TC28 – Empty cart state,Sprint 2 – Cart & Checkout,functional,medium,30-04-26,
-TC-29,TC29 – Proceed to checkout,Sprint 2 – Cart & Checkout,functional,high,30-04-26,
-TC-30,TC30 – Order summary accuracy,Sprint 2 – Cart & Checkout,functional,high,30-04-26,
-TC-31,TC31 – Checkout with empty cart,Sprint 2 – Cart & Checkout,functional,high,30-04-26,
-TC-32,TC32 – Checkout network interruption,Sprint 2 – Cart & Checkout,functional,critical,30-04-26,
+Test Case ID,Test Scenario,Test Steps,Expected Result,Priority,Test Type,Status,Suite
+TC-01,User Registration,Verify new user can register with valid details,"1. Open Online Book Store registration page
+2. Enter valid name, email, password, confirm password
+3. Click Register",Account is created successfully and confirmation/login page is displayed,High,Smoke,Pass,Registration
+TC-02,User Registration,Verify registration fails with already registered email,"1. Open registration page
+2. Enter an already registered email and valid other fields
+3. Click Register",Error message is displayed indicating email already exists; account is not created,High,Negative,Pass,Registration
+TC-03,User Registration,Verify registration fails when mandatory fields are empty,"1. Open registration page
+2. Leave mandatory fields blank
+3. Click Register",Validation messages are shown for required fields; registration is blocked,Medium,Negative,Pass,Registration
+TC-04,Login and Authentication,Verify login with valid credentials,"1. Open login page
+2. Enter valid registered email and password
+3. Click Login",User is authenticated and redirected to home/catalog page,High,Smoke,Pass,Login & Authentication
+TC-05,Login and Authentication,Verify login fails with invalid password,"1. Open login page
+2. Enter valid email and incorrect password
+3. Click Login",Error message displayed; user remains on login page,High,Negative,Pass,Login & Authentication
+TC-06,Login and Authentication,Verify locked/unauthenticated user cannot access protected checkout,"1. Log out / open browser in fresh session
+2. Attempt to navigate directly to checkout URL",User is redirected to login page; checkout is not accessible,High,Regression,Pass,Login & Authentication
+TC-07,Browse Book Catalog,Verify book catalog displays available books,"1. Login (if required) or open home page
+2. Navigate to Book Catalog","Catalog loads and displays books with title, author, price and image",High,Smoke,Pass,Browse Catalog
+TC-08,Browse Book Catalog,Verify catalog handles empty/no-results gracefully,"1. Open catalog
+2. Apply filter/category that has no books (or simulate empty)",User-friendly 'No books found' message is displayed; no crash,Low,Negative,Blocked,Browse Catalog
+TC-09,Search Books,Verify search by book title returns relevant results,"1. Open catalog/search bar
+2. Enter a valid book title keyword
+3. Click Search",Matching books are displayed in results,High,Smoke,Pass,Search Books
+TC-10,Search Books,Verify search by author returns relevant results,"1. Open search bar
+2. Enter a known author name
+3. Click Search",Books by the entered author are displayed,Medium,Regression,Pass,Search Books
+TC-11,Search Books,Verify search with invalid keyword shows no-result message,"1. Open search bar
+2. Enter random/non-existing keyword
+3. Click Search",'No results found' message is displayed; system remains stable,Medium,Negative,Pass,Search Books
+TC-12,View Book Details,Verify user can view book details page,"1. Open book catalog
+2. Click on a book title/image","Book details page opens showing title, author, price, description and availability",High,Smoke,Pass,View Book Details
+TC-13,View Book Details,Verify book details show correct price and stock info,"1. Open a known book's details page
+2. Compare displayed price/stock with catalog data",Displayed price and availability match expected catalog data,Medium,Regression,Fail,View Book Details
+TC-14,Add Books to Cart,Verify user can add a book to cart from details page,"1. Open a book details page
+2. Click 'Add to Cart'",Book is added to cart; cart count updates and confirmation is shown,High,Smoke,Pass,Cart
+TC-15,Add Books to Cart,Verify user can update book quantity in cart,"1. Add a book to cart
+2. Open cart
+3. Change quantity to 2 and update",Cart quantity and total price update correctly,High,Regression,Pass,Cart
+TC-16,Add Books to Cart,Verify user can remove a book from cart,"1. Add a book to cart
+2. Open cart
+3. Click Remove",Book is removed from cart and total is recalculated,Medium,Regression,Pass,Cart
+TC-17,Add Books to Cart,Verify adding out-of-stock book is prevented,"1. Open an out-of-stock book details page
+2. Attempt to click 'Add to Cart'",Add to Cart is disabled or an appropriate out-of-stock message is shown,High,Negative,Pass,Cart
+TC-18,Checkout Process,Verify logged-in user can complete checkout with valid details,"1. Login and add a book to cart
+2. Proceed to checkout
+3. Enter valid shipping/payment details
+4. Place order",Checkout completes successfully and order confirmation is displayed,Critical,Smoke,Pass,Checkout
+TC-19,Checkout Process,Verify checkout fails with missing required shipping/payment fields,"1. Add book to cart and proceed to checkout
+2. Leave required fields blank
+3. Click Place Order",Validation errors are shown; order is not placed,High,Negative,Pass,Checkout
+TC-20,Order Confirmation,Verify order confirmation page shows order summary,"1. Complete a successful checkout
+2. View order confirmation page","Order confirmation displays order ID, items, total amount and delivery info",High,Regression,Pass,Order Confirmation
+TC-21,Order Confirmation,Verify confirmation email/notification is triggered after order (if configured),"1. Complete a successful checkout
+2. Check registered email/notification inbox",Order confirmation email/notification is received with correct order details,Medium,Automation Candidate,Blocked,Order Confirmation
+TC-22,Login and Authentication,Verify password is masked on login/registration fields,"1. Open login or registration page
+2. Enter password in password field",Password characters are masked (not visible in plain text),Medium,Security/Negative,Pass,Login & Authentication

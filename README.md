@@ -9,17 +9,17 @@ QA Internship assessments for **10Pearls**.
 | Assessment | Deliverable | Description |
 |------------|-------------|-------------|
 | Assessment 1 | [Assignment1_ReqAnalysis.docx](Assignment1_ReqAnalysis.docx) | Requirement Analysis |
-| Assessment 2 | [Assignment-2/](Assignment-2/) | Test documentation, test cases, and test run report (Execution/Reporting: 16 Dec 2026) |
+| Assessment 2 | [Assignment-2/](Assignment-2/) | Test plan, test cases, and test execution report (Online Book Store, 16 Dec 2026) |
 | Assessment 3 | [Assignment-3/](Assignment-3/) | Bug report (Excel) |
 
 ## Assessment 2 Files
 
 | File | Description |
 |------|-------------|
-| [Test Documentation.docx](Assignment-2/Test%20Documentation.docx) | Test documentation |
-| [test_cases.csv](Assignment-2/test_cases.csv) | Test cases |
-| [Report_Summary.html](Assignment-2/Report_Summary.html) | Test execution summary report |
-| [test_run_report.pdf](Assignment-2/test_run_report.pdf) | Exported test run report (PDF) |
+| [Test Plan - Online Book Store.docx](Assignment-2/Test%20Plan%20-%20Online%20Book%20Store.docx) | High-level test plan (author: Qasim Zahoor) |
+| [test_cases.csv](Assignment-2/test_cases.csv) | 22 test cases (steps, expected result, type, status) |
+| [Report_Summary.html](Assignment-2/Report_Summary.html) | Test execution summary (Execution/Reporting: 16 Dec 2026) |
+| [test_run_report.pdf](Assignment-2/test_run_report.pdf) | Test execution report PDF |
 
 ## View & Edit Options
 
