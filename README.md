@@ -9,16 +9,16 @@ QA Internship assessments for **10Pearls**.
 | Assessment | Deliverable | Description |
 |------------|-------------|-------------|
 | Assessment 1 | [Assignment1_ReqAnalysis.docx](Assignment1_ReqAnalysis.docx) | Requirement Analysis |
-| Assessment 2 | [Assignment#2/](Assignment#2/) | Test documentation, test cases, and test run report (Execution/Reporting: 16 Dec 2026) |
+| Assessment 2 | [Assignment-2/](Assignment-2/) | Test documentation, test cases, and test run report (Execution/Reporting: 16 Dec 2026) |
 
 ## Assessment 2 Files
 
 | File | Description |
 |------|-------------|
-| [Test Documentation.docx](Assignment%232/Test%20Documentation.docx) | Test documentation |
-| [test_cases.csv](Assignment%232/test_cases.csv) | Test cases |
-| [Report_Summary.html](Assignment%232/Report_Summary.html) | Test execution summary report |
-| [test_run_report.pdf](Assignment%232/test_run_report.pdf) | Exported test run report (PDF) |
+| [Test Documentation.docx](Assignment-2/Test%20Documentation.docx) | Test documentation |
+| [test_cases.csv](Assignment-2/test_cases.csv) | Test cases |
+| [Report_Summary.html](Assignment-2/Report_Summary.html) | Test execution summary report |
+| [test_run_report.pdf](Assignment-2/test_run_report.pdf) | Exported test run report (PDF) |
 
 ## View & Edit Options
 
