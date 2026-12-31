@@ -12,6 +12,7 @@ QA Internship assessments for **10Pearls**.
 | Assessment 1 | [Assignment1_ReqAnalysis.docx](Assignment1_ReqAnalysis.docx) | Requirement Analysis |
 | Assessment 2 | [Assignment-2/](Assignment-2/) | Test plan, test cases, and test execution report (Online Book Store) |
 | Assessment 3 | [Assignment-3/](Assignment-3/) | Bug reports + release notes (Excel) |
+| Assessment 4 | [Assignment-4/](Assignment-4/) | Playwright UI automation for Daraz.pk (POM) |
 
 ## Assignment 2 (Test Plan & Test Cases) — Guideline Compliant
 
@@ -60,4 +61,20 @@ QA Internship assessments for **10Pearls**.
 | **Edit README** | [Edit on GitHub](https://github.com/qasimzahoor825/QA-Intern-10Pearls/edit/main/README.md) |
 
 > **Note:** `.docx`/`.xlsx` files are binary and cannot be edited directly on GitHub. Download and edit in Microsoft Office/Google Docs-compatible apps, then upload the updated version.
+
+## Assignment 4 (Playwright Automation - Daraz.pk)
+
+| File | Description |
+|------|-------------|
+| [Assignment-4/](Assignment-4/) | Playwright project (tests, Page Objects, config, README) |
+| [tests/daraz.spec.js](Assignment-4/tests/daraz.spec.js) | End-to-end UI test covering search, filters, product count, and product details |
+| [pages/](Assignment-4/pages/) | Page Object Model classes (`HomePage`, `SearchResultsPage`, `ProductDetailsPage`) |
+
+**How to run:**
+```bash
+cd Assignment-4
+npm install
+npx playwright install
+npm test
+```
 
